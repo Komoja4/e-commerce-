@@ -77,3 +77,23 @@
 [data-theme="dark"] .contact-form-note.success{color:#a8c58b}
 [data-theme="dark"] .contact-form-note.error{color:#f09a83}
 @media(max-width:760px){.contact-hero{padding:48px 7%}.contact-content{grid-template-columns:1fr;gap:35px;padding:48px 6% 60px}.contact-form-card{padding:28px 22px}.contact-details h2{font-size:34px}.contact-bottom{padding:20px 6%;font-size:15px}.collection-header nav{overflow-x:auto;max-width:56vw;scrollbar-width:none}.collection-header nav::-webkit-scrollbar{display:none}}
+
+/* Restrained, consistent typography and icon treatment */
+body{font-family:'DM Sans',Arial,sans-serif;letter-spacing:.005em;line-height:1.55}
+.hero h1,.section-heading h2,.story-copy h2,.newsletter h2,.checkout-modal h2,.login-art-caption h1,.login-form-wrap>h2,.collection-hero h1,.category-banner h1,.collection-title h2,.detail-info h1,.contact-hero h1,.contact-details h2,.contact-form-card h2{font-family:'DM Sans',Arial,sans-serif;font-weight:500;letter-spacing:-1.5px;line-height:1.08}
+.hero h1 em,.section-heading h2 em,.story-copy h2 em,.newsletter h2 em,.checkout-modal h2 em,.login-art-caption h1 em,.login-form-wrap>h2 em,.collection-hero h1 em,.category-banner h1 em,.collection-title h2 em,.detail-info h1 em,.contact-hero h1 em,.contact-details h2 em,.contact-form-card h2 em{font-style:normal;font-weight:600}
+.primary-button,.text-link,.main-nav a,.collection-header nav a,.category-tabs button,.bag-button,.contact-method{font-weight:500}
+.eyebrow svg,.contact-hours>svg{color:var(--orange);flex-shrink:0}
+.product-rating,.detail-rating{display:flex;align-items:center;gap:4px}
+.contact-note{display:flex;align-items:center;gap:9px}
+.theme-toggle svg,.icon-button svg,.bag-button svg{stroke-width:1.8}
+.ticker{display:flex;align-items:center;white-space:nowrap}
+.ticker .ticker-track{display:flex;width:max-content;min-width:0;justify-content:flex-start;animation:ticker-scroll 28s linear infinite;will-change:transform}
+.ticker .ticker-group{display:flex;flex:0 0 auto;width:max-content;min-width:max-content;align-items:center;justify-content:flex-start;gap:24px;padding:0 24px}
+.ticker .ticker-group span{color:var(--orange);font-size:12px}
+.ticker:hover .ticker-track,.ticker:focus-within .ticker-track{animation-play-state:paused}
+@keyframes ticker-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.ticker .ticker-track{animation:none;transform:none}.ticker .ticker-group[aria-hidden="true"]{display:none}}
+.contact-hero,.category-banner{text-align:center}
+.contact-hero>.eyebrow,.category-banner>.eyebrow{justify-content:center}
+.contact-hero>p,.category-banner>p{margin-left:auto;margin-right:auto}

@@ -36,6 +36,7 @@ yarn-error.log*
 
 # vercel
 .vercel
+app/shop/page.onedrive-placeholder
 
 # typescript
 *.tsbuildinfo

@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
-import { Moon } from "lucide-react";
+import { SunMoon } from "lucide-react";
 
 type Theme = "light" | "dark";
 
@@ -22,7 +22,7 @@ export default function ThemeToggle() {
   }
 
   return <button className="theme-toggle" type="button" onClick={toggleTheme} aria-label="Toggle dark and light mode" title="Toggle dark and light mode">
-    <Moon size={17}/>
+    <SunMoon size={17}/>
     <span>Theme</span>
   </button>;
 }
